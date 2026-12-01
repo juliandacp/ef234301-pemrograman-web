@@ -1,4 +1,4 @@
-# Quiz 1: Personal Website
+# Personal Website
 
 Website personal statis yang dibangun menggunakan **HTML**, **CSS**, dan **JavaScript** murni (tanpa framework) sebagai media perkenalan diri. Proyek ini terdiri dari lima halaman, yaitu Homepage, Profile, Hometown (Tulungagung), Local Food, dan Tourist Places, serta dideploy dengan **Vercel** menggunakan *page routing* berawalan `/quiz1`.
 
