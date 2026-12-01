@@ -1,45 +1,53 @@
-<div align="center">
+# Quiz 1: Personal Website
 
-# Quiz 1 - Personal Website
+Website personal statis yang dibangun menggunakan **HTML**, **CSS**, dan **JavaScript** murni (tanpa framework) sebagai media perkenalan diri. Proyek ini terdiri dari lima halaman, yaitu Homepage, Profile, Hometown (Tulungagung), Local Food, dan Tourist Places, serta dideploy dengan **Vercel** menggunakan *page routing* berawalan `/quiz1`.
 
-## Static Website dengan HTML, CSS, dan JavaScript
+## Fitur
 
-</div>
+- **Lima Halaman Utama**:
+  - **Homepage**: Perkenalan singkat, tautan unduh CV, dan tautan media sosial.
+  - **Profile**: Informasi diri beserta daftar pengalaman (*Experience*).
+  - **Hometown**: Penjelasan singkat tentang Tulungagung lengkap dengan peta daerah.
+  - **Local Food**: Enam makanan khas Tulungagung.
+  - **Tourist Places**: Dua belas destinasi wisata di Tulungagung dan sekitarnya.
+- **Efek Mengetik (*Typing Effect*)**: Teks peran pada Homepage berganti otomatis dengan animasi mengetik dan menghapus.
+- **Mode Gelap/Terang**: Tema dapat diubah melalui navbar dan pilihan pengguna disimpan di `localStorage`.
+- **Desain Responsif**: Tata letak menyesuaikan ukuran layar, dengan menu *hamburger* pada tampilan mobile.
 
-Quiz ini bertujuan untuk membangun sebuah **website personal statis** menggunakan HTML, CSS, dan JavaScript. Website berfungsi sebagai media perkenalan diri yang memuat lima bagian utama, yaitu Homepage sebagai halaman utama, Profile yang berisi informasi tentang diri saya, Hometown yang menjelaskan secara singkat kota asal saya, Local Food yang mengangkat makanan khas dari daerah asal, serta Tourist Places yang berisi panduan tempat wisata di kota asal saya.
+## Struktur Proyek
 
-Setiap halaman diakses melalui struktur URL (page routing) tertentu dengan awalan `/quiz1`, sebagaimana berikut:
+```text
+quiz1/
+├── assets/
+│   ├── food/                  # Foto makanan khas Tulungagung
+│   ├── hometown/              # Peta Tulungagung
+│   ├── tourist/               # Foto destinasi wisata
+│   └── profile.png            # Foto profil
+├── index.html                 # Homepage
+├── profile.html               # Halaman Profile
+├── hometown.html              # Halaman Hometown
+├── food.html                  # Halaman Local Food
+├── tourist.html               # Halaman Tourist Places
+├── script.js                  # Tema, menu mobile, efek mengetik, dan tahun otomatis
+├── style.css                  # Styling seluruh halaman (termasuk mode gelap & responsif)
+├── vercel.json                # Konfigurasi routing /quiz1 pada Vercel
+└── README.md
+```
 
-- (Your Domain)/quiz1 untuk Homepage
-- (Your Domain)/quiz1/profile untuk halaman Profile
-- (Your Domain)/quiz1/hometown untuk halaman Hometown
-- (Your Domain)/quiz1/food untuk halaman Local Food
-- (Your Domain)/quiz1/tourist untuk halaman Tourist Places
+## Cara Menjalankan Server Lokal
 
-## Link Website
+Jalankan server statis dari root proyek menggunakan Python:
 
-Website dapat diakses melalui tautan berikut:
+```bash
+python -m http.server 8000
+```
 
-https://about-julian.vercel.app/quiz1
+Kemudian buka `http://localhost:8000`.
 
-## Tampilan
+Untuk menguji routing `/quiz1` sesuai `vercel.json`, gunakan Vercel CLI (`npm i -g vercel`):
 
-1. Homepage
+```bash
+vercel dev
+```
 
-    ![Homepage](assets/report/home-page.png)
-
-2. Profile
-
-    ![Profile](assets/report/profile-page.png)
-
-3. Hometown
-
-    ![Hometown](assets/report/hometown-page.png)
-
-4. Local Food
-
-    ![Local Food](assets/report/local-food-page.png)
-
-5. Tourist Places
-
-    ![Tourist Places](assets/report/tourist-place-page.png)
+Kemudian buka `http://localhost:3000/quiz1`.
