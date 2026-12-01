@@ -24,7 +24,7 @@ Website toko pakaian online yang dibangun menggunakan **Laravel**, **PHP**, dan 
 ## Struktur Proyek
 
 ```text
-webpro-d-midterm-2026/
+midterm-exam/
 ├── app/                       # Logika aplikasi (model dan controller)
 ├── bootstrap/                 # Inisialisasi framework Laravel
 ├── config/                    # Konfigurasi aplikasi
